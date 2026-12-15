@@ -349,7 +349,7 @@ a:hover { color: var(--wine-dark); }
 
 .addon {
   display: grid;
-  grid-template-columns: 150px 1fr;
+  grid-template-columns: 220px 1fr;
   gap: 1.8rem;
   align-items: center;
   border: 2px solid var(--wine);
@@ -357,7 +357,7 @@ a:hover { color: var(--wine-dark); }
   padding: 1.4rem 1.8rem;
 }
 
-.addon img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; object-position: 70% 12%; }
+.addon img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; }
 
 .addon h3 { font-size: 1.1rem; }
 
@@ -407,7 +407,7 @@ a:hover { color: var(--wine-dark); }
 @media (max-width: 780px) {
   .feature img { aspect-ratio: 4 / 3; }
   .feature-body { padding: 1.9rem 1.3rem 2.1rem; }
-  .addon { grid-template-columns: 92px 1fr; gap: 1.1rem; padding: 1.2rem; }
+  .addon { grid-template-columns: 120px 1fr; gap: 1.1rem; padding: 1.2rem; }
   .events-grid { grid-template-columns: 1fr; }
   .events-cell + .events-cell { border-left: 0; border-top: 2px solid var(--wine); }
 }
