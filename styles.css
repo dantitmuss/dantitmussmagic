@@ -374,6 +374,8 @@ a:hover { color: var(--wine-dark); }
   text-align: center;
 }
 
+.testimonial figure + figure { margin-top: 1.5rem; }
+
 .testimonial blockquote { margin: 0 auto; max-width: 760px; }
 
 .testimonial blockquote p { margin: 0; font-size: 1.3rem; font-style: italic; line-height: 1.6; }
