@@ -363,6 +363,34 @@ a:hover { color: var(--wine-dark); }
 
 .addon p { margin: 0; color: var(--ink-soft); }
 
+/* Testimonial */
+.testimonial { padding: 0 6vw 7rem; max-width: 1200px; margin: 0 auto; }
+
+.testimonial figure {
+  margin: 0;
+  padding: 3.2rem 6vw;
+  background: var(--wine);
+  color: var(--cream);
+  text-align: center;
+}
+
+.testimonial blockquote { margin: 0 auto; max-width: 760px; }
+
+.testimonial blockquote p { margin: 0; font-size: 1.3rem; font-style: italic; line-height: 1.6; }
+
+.testimonial figcaption {
+  margin-top: 1.4rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 640px) {
+  .testimonial figure { padding: 2.4rem 1.4rem; }
+  .testimonial blockquote p { font-size: 1.12rem; }
+}
+
 /* Events */
 .events { padding: 1.5rem 6vw 7rem; max-width: 1200px; margin: 0 auto; }
 
