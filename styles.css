@@ -208,6 +208,25 @@ a:hover { color: var(--wine-dark); }
 
 .btn-outline:hover { background: var(--wine); color: var(--cream); }
 
+/* Hero photo */
+.hero-photo {
+  width: 88vw;
+  max-width: 960px;
+  margin: 0 auto 6.5rem;
+  border: 3px solid var(--wine);
+  padding: 12px;
+}
+
+.hero-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 640px) {
+  .hero-photo { margin-bottom: 4rem; padding: 8px; }
+}
+
 /* About */
 .about {
   padding: 1.5rem 6vw 6.5rem;
